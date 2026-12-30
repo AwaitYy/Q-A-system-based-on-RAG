@@ -2,6 +2,12 @@
 
 Author：Await Li, KarlJx15, MoZuiyun
 
+<p align="center">
+  <a href="#zh">中文</a> ｜ <a href="#en">English</a>
+</p>
+
+<a id="zh" name="zh"></a>
+
 基于通义千问大语言模型，搭建了RAG(检索增强生成)问答系统。
 
 本项目为大学生课设demo，仍存在不完善之处，欢迎大家交流指正
@@ -55,6 +61,8 @@ Author：Await Li, KarlJx15, MoZuiyun
 在运行该文件时，第一次运行由于需要完成文档的预处理、嵌入向量的生成、外挂知识库的建立等操作，因此提问第一个问题耗时相对较长。外挂知识库建立完成后将保存在data文件夹中，该项目提供已建立的外挂知识库，也可以删除重新建立。在外挂知识库建立完成后，后续提问时时将会跳过该步骤，降低运行时间。
 
 ---
+
+<a id="en" name="en"></a>
 
 Based on the Tongyi Qianwen LLM, a RAG (Retrieval-Augmented Generation) Q&A system has been built.
 
