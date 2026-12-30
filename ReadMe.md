@@ -12,7 +12,7 @@
 
 基于通义千问大语言模型，搭建了RAG(检索增强生成)问答系统。
 
-本项目为大学生课设demo，仍存在不完善之处，欢迎大家交流指正
+本项目为大学生项目demo，仍存在不完善之处，欢迎大家交流指正
 
 仅供参考，引用请标注出处
 
@@ -68,7 +68,7 @@
 
 Based on the Tongyi Qianwen LLM, a RAG (Retrieval-Augmented Generation) Q&A system has been built.
 
-This project serves as a demo for a university course project and is still a work in progress. Feedback and suggestions are welcome.
+This project serves as a demo for a university project and is still a work in progress. Feedback and suggestions are welcome.
 
 For reference only; please cite the source when quoting.
 
