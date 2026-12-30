@@ -1,4 +1,4 @@
-## A Q&Asystem based on RAG (基于RAG的问答系统)
+## A Q&A system based on RAG (基于RAG的问答系统)
 
 <p align="center">
   Author：Await Li, KarlJx15, MoZuiyun
