@@ -1,6 +1,8 @@
 ## A Q&Asysrtem based on RAG (基于RAG的问答系统)
 
-Author：Await Li, KarlJx15, MoZuiyun
+<p align="center">
+  Author：Await Li, KarlJx15, MoZuiyun
+</p>
 
 <p align="center">
   <a href="#zh">中文</a> ｜ <a href="#en">English</a>
